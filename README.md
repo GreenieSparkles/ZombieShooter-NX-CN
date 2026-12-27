@@ -18,7 +18,11 @@ Release 包含**中文版 NRO / NSP** 和**汉化改动过的游戏文件**（�
 - `ZombieShooter.nro` — 中文版 NRO（hbmenu 运行版）
 - `ZombieShooter.nsp` — 中文版本体 NSP
 - `ZombieShooter-NX-CN-localized-game-files.zip` — 汉化改动过的游戏文件（localized_game_files/、fontcn/、text_zh/ 等）
-- 用法：自备原版《僵尸射手》PC 游戏数据（`switch\zombieshooter\data\`），把 zip 里的文件按相对路径覆盖进去，再放上 NRO（或用 NSP 启动），即可得到与中文整合包相同的汉化效果。
+- 用法：
+  1. 自备原版《僵尸射手》（Zombie Shooter）PC 游戏数据。
+  2. 按原项目 [Bonanno1234/ZombieShooter-NX](https://github.com/Bonanno1234/ZombieShooter-NX) 的说明构建 Switch 移植版（或使用已有的 Switch 移植版包）。
+  3. 把 `ZombieShooter-NX-CN-localized-game-files.zip` 里的文件按相对路径覆盖到移植版的数据目录（`switch\zombieshooter\data\`）。
+  4. 用本 Release 的 `ZombieShooter.nro`（或 `ZombieShooter.nsp`）启动，即可得到与中文整合包相同的汉化效果。
 - 完整清单（大小 / SHA-256）：[LOCALIZED_GAME_FILES.md](LOCALIZED_GAME_FILES.md)
 
 ---
