@@ -65,7 +65,7 @@ ZombieShooter-NX-cn\
 
 ## 怎么用这个补丁
 
-已经构建好 **英文原版 ZombieShooter-NX** 包（并自备合法 PC 游戏数据）的用户：
+先自备原版《僵尸射手》（Zombie Shooter）PC 游戏数据，按原项目 [Bonanno1234/ZombieShooter-NX](https://github.com/Bonanno1234/ZombieShooter-NX) 的说明构建 **英文原版 ZombieShooter-NX** Switch 移植版（或使用已有的 Switch 移植版包），然后：
 
 1. 把 `localized_game_files\` 里的 `Maps\`、`vid\` 按相对路径覆盖到 `SD:\switch\zombieshooter\data\`；
 2. 把 `fontcn\` 复制到 `SD:\switch\zombieshooter\data\fontcn\`（新目录）；
