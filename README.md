@@ -11,6 +11,18 @@
 
 ---
 
+## Release 附件（NRO / NSP + 汉化文件）
+
+Release 包含**中文版 NRO / NSP** 和**汉化改动过的游戏文件**（贴图 / 字库 / 文本），**不包含任何完整游戏数据**（不含关卡、音频、模型、原版贴图）。
+
+- `ZombieShooter.nro` — 中文版 NRO（hbmenu 运行版）
+- `ZombieShooter.nsp` — 中文版本体 NSP
+- `ZombieShooter-NX-CN-localized-game-files.zip` — 汉化改动过的游戏文件（localized_game_files/、fontcn/、text_zh/ 等）
+- 用法：自备原版《僵尸射手》PC 游戏数据（`switch\zombieshooter\data\`），把 zip 里的文件按相对路径覆盖进去，再放上 NRO（或用 NSP 启动），即可得到与中文整合包相同的汉化效果。
+- 完整清单（大小 / SHA-256）：[LOCALIZED_GAME_FILES.md](LOCALIZED_GAME_FILES.md)
+
+---
+
 ## 仓库里有什么
 
 ```
